@@ -1,0 +1,121 @@
+
+.container232 {
+   
+    padding: 20px;
+    background-color: #ffffff;
+    border-radius: 20px;
+    width: 150%;
+    max-width: 150%;
+    min-width: 150%;
+    margin-left: -25%;
+
+  }
+  
+  .inn123 {
+
+      
+    margin-left: 50%;
+  
+      width: 200px;
+      
+    height: 30px;
+    border: 1px solid #4e54c8;
+    border-radius: 8px;
+    
+    font-size: 16px;
+    color: #333;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+    text-align: right;
+  }
+  
+
+
+  .inn1231{
+    margin-left : -70%;
+     height: 40px; 
+     border-radius: 8px;
+  }
+  .clinicIdText {
+    margin-bottom: 5px;
+    font-size: 16px;
+    text-align: right;
+  }
+  
+
+  
+
+
+
+
+
+  .error-message {
+    color: red;
+    font-weight: bold;
+  }
+
+  
+ .children-list {
+    margin-top: 20px;
+    display: flex;
+    gap: 10px;
+    flex-wrap: wrap;
+    justify-content: center;
+  }
+  
+  
+ 
+  .child-button {
+    padding: 10px 15px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    cursor: pointer;
+  }
+  
+  .child-button.selected {
+    background-color: #2f4a9a;
+
+    color: white;
+  }
+ 
+  .time-slots {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 10px; 
+    margin-left: 15%;
+    width: 70%;
+    max-width: 70%;
+    min-width: 70;
+    padding-left: 10px;
+}
+
+.time-slot {
+  height: 30px;
+  max-height: 30%;
+    padding: 10px;
+    border: 1px solid #ddd;
+    text-align: center;
+    background-color: #f9f9f9;
+    border-radius: 5px;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+    
+}
+  .time-slot {
+    padding: 10px;
+    border: 1px solid #ccc;
+    margin-bottom: 5px;
+    text-align: center;
+    cursor: pointer;
+  }
+  
+  .time-slot.booked {
+    direction: rtl;
+    display: flex;
+    align-items: center;
+    background-color: red;
+    color: white;
+    align-items: center;
+  }
+    .time-slot.selected {
+    background-color: #0056b3;
+    color: white;
+  }

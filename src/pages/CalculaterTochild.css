@@ -1,0 +1,212 @@
+.form-group input[type="date"] {
+    margin-top: 5px;
+  }
+.modal {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background-color: rgba(0, 0, 0, 0.7);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  z-index: 9999; 
+}
+
+.modal-content {
+  background-color: #fff;
+  padding: 20px;
+  border-radius: 8px;
+  width: 300px;
+  text-align: center;
+  position: relative;
+}
+
+.modal-content p {
+  color: black;
+  margin-bottom: 20px;
+}
+
+.modal .close-btn {
+  position: absolute;
+  top: 10px;
+  right: 10px;
+  background-color: transparent;
+  border: none;
+  color: #000;
+  font-size: 20px;
+  cursor: pointer;
+}
+
+.warning-icon {
+  font-size: 40px;
+  color: #f39c12; 
+  margin-bottom: 15px;
+}
+
+.close-btn {
+  font-size: 20px;
+  cursor: pointer;
+  background-color: transparent;
+  border: none;
+  color: #f39c12;
+  width: 40px;
+  text-align: center;
+  align-items: center;
+
+}
+  .gender-group label {
+    display: block;
+  }
+  
+  .gender-options {
+    display: flex;
+    align-items: center;
+  }
+ 
+  
+  .gender-options label {
+    margin-right: 5px;
+  }
+  
+ 
+  
+  .container12 {
+    max-width: 600px;
+    width: 600px;
+    margin: 0 auto;
+    height: 700px;
+    background-color: white;
+    padding: 20px;
+    border-radius: 8px;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+  }
+  
+  div.container12 h1 {
+    font-size: 1cm;
+    text-align: center;
+    
+  }
+  
+  .form-group {
+    margin-bottom: 20px;
+  }
+  
+  label {
+    display: block;
+    margin-bottom: 5px;
+  }
+  
+  input[type="range"] {
+    width: 100%;
+  }
+  
+  input[type="radio"] {
+    margin-right: -350px;
+  }
+  
+  span {
+    font-weight: bold;
+  }
+  
+  .result {
+    margin-top: 20px;
+    padding: 10px;
+    background-color: #f1f1f1;
+    border-radius: 5px;
+    text-align: center;
+    font-size: 16px;
+    font-weight: bold;
+  }
+input[type="range"] {
+    -webkit-appearance: none;
+    appearance: none;
+    height: 8px;
+    background: #e0e0e0;
+    border-radius: 5px;
+    outline: none;
+  }
+  
+  input[type="range"]:focus {
+    background: #b3b3b3; 
+  }
+  
+  input[type="range"]::-webkit-slider-runnable-track {
+    height: 8px;
+    border-radius: 5px;
+    background: #7494ec; 
+  }
+  
+  input[type="range"]::-webkit-slider-thumb {
+    -webkit-appearance: none;
+    appearance: none;
+    width: 20px;
+    height: 20px;
+    margin-top: -6px;
+    border-radius: 50%;
+    background: #7494ec; 
+    cursor: pointer;
+  }
+  
+  input[type="range"]:focus::-webkit-slider-runnable-track {
+    background: #7494ec;
+  }
+  
+  input[type="range"]:focus::-webkit-slider-thumb {
+    background: #7494ec;
+  }
+  
+  input[type="range"]::-moz-range-track {
+    height: 8px;
+    border-radius: 5px;
+    background: #7494ec; 
+  }
+  
+  input[type="range"]::-moz-range-thumb {
+    width: 20px;
+    height: 20px;
+    border-radius: 50%;
+    background: #7494ec; 
+    cursor: pointer;
+  }
+  
+  input[type="range"]::-ms-track {
+    height: 8px;
+    border-radius: 5px;
+    background: #7494ec; 
+    border-color: transparent;
+    color: transparent;
+  }
+.form-group label i {
+  font-size: 24px; 
+  margin-right: 10px; 
+  color: #7494ec; 
+  transition: transform 0.3s ease; 
+}
+
+.form-group label i:hover {
+  transform: scale(1.2);
+}
+  input[type="range"]::-ms-thumb {
+    width: 20px;
+    height: 20px;
+    border-radius: 50%;
+    background: #7494ec; 
+    cursor: pointer;
+  }
+  div.container12 button.active {
+    background-color: #7494ec;
+    color: white
+  }
+  div.container12 button {
+    margin: 5px;
+    padding: 10px 15px;
+    font-size: 14px;
+    border: none;
+    color: #7494ec;
+    background-color: #e0e0e0;
+    cursor: pointer;
+    border-radius: 5px;
+  }
+  

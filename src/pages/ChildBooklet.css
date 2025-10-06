@@ -1,0 +1,213 @@
+.main-title {
+  font-size: 32px;
+  color: #333;
+  margin-bottom: -15px;
+  text-align: center;
+}
+
+.subtitle {
+  font-size: 18px;
+  color: #666;
+  text-align: center;
+  padding-left: 10px;
+}
+.female .icon {
+  color: #FF69B4; 
+}
+
+.child-select {
+  font-size: 16px;
+  border: 1px solid #ddd;
+  border-radius: 10px;
+  width: 400px;
+  display: block;
+  margin: 0 auto 30px;
+}
+
+.booklet-container {
+  text-align: center;
+  padding: 30px;
+  background-color: #fff;
+  border-radius: 15px;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+  margin: 20px auto;
+  max-width: 800px;
+  max-height: 700px;
+}
+
+.booklet {
+  margin: 0 auto;
+  max-width: 100%;
+  margin-left: -20px;
+  margin-top: -20px;
+}
+
+.flip-book {
+  height: 500px;
+  position: relative;
+  padding: 20px;
+  margin-left: 28%;
+  background-color: #ebecfa;
+  border-radius: 10px;
+  display: flex;
+  justify-content: center; 
+  align-items: center; 
+}
+
+.book-page {
+  padding: 20px;
+  font-size: 18px;
+  line-height: 1.6;
+  height: 440px;
+  box-shadow: inset 4px 4px 4px 4px rgba(195, 198, 244, 0.1);
+  position: relative;
+  background-color: #fff;
+  display: flex;
+  flex-direction: column;
+  align-items: center; 
+}
+
+.book-page p {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-bottom: 15px;
+}
+
+.book-page p strong {
+  margin-left: 10px;
+}
+
+.flip-book .react-flip-page-swipe-hint {
+  position: absolute;
+  bottom: 20px;
+  left: 50%;
+  transform: translateX(-50%);
+  font-size: 30px;
+  color: #333;
+}
+
+.ss {
+  padding-top: 40px;
+}
+
+.child-image {
+  width: 200px;
+  height: auto;
+  border-radius: 50%;
+  margin-bottom: 20px;
+}
+
+.icon-container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+.icon{
+  margin-top: -10px;
+}
+.info-container {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  margin: 10px 0;
+}
+
+.info-container .icon {
+  font-size: 24px;
+  margin-right: 10px;
+  padding-top: 0px;
+  color: #7494ec;
+}
+.female .info-container .icon {
+  color: #ec9fc5; 
+}
+.female .flip-book {
+  background-color: #ec9fc5; 
+}
+.info-container .title {
+  font-weight: bold;
+  font-size: 18px;
+  color: #333;
+   margin-right: 10px; 
+  flex-shrink: 0;
+}
+
+.info-container .value {
+  font-size: 16px;
+  padding-bottom: 16px;
+  color: #666;
+}
+
+.icon-container svg {
+  font-size: 24px;
+  margin-bottom: 10px;
+}
+.flip-book {
+  height: 500px;
+  position: relative;
+  padding: 20px;
+  margin-left: 28%;
+  background-color:#7494ec;
+  border-radius: 10px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+div.a474 h2{color: black;}
+.nav-arrow {
+  position: absolute;
+  top: 50%;
+  transform: translateY(-50%);
+  background-color: rgba(0, 0, 0, 0.5);
+  color: #fff;
+  font-size: 30px;
+  border: none;
+  padding: 10px;
+  cursor: pointer;
+  z-index: 10;
+}
+
+.nav-arrow.left {
+  left: 10px;
+}
+
+.nav-arrow.right {
+  right: 10px;
+}
+
+.arrow-left {
+  position: absolute;
+  left: 10px;
+  top: 50%;
+  transform: translateY(-50%);
+  font-size: 40px;
+  color: #333;
+  cursor: pointer;
+}
+
+.arrow-right {
+  position: absolute;
+  right: 10px;
+  top: 50%;
+  transform: translateY(-50%);
+  font-size: 40px;
+  color: #333;
+  cursor: pointer;
+}
+
+.booklet-container {
+  direction: rtl;
+}
+
+.booklet {
+  text-align: right; 
+}
+
+.book-page {
+  direction: rtl; 
+  text-align: right; 
+}
+
+

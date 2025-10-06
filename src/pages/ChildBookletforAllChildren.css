@@ -1,0 +1,108 @@
+.app-container {
+    font-family: 'Arial', sans-serif;
+    padding: 20px;
+    background-color: #f9f9f9;
+    max-width: 1200px;
+    margin: auto;
+    border-radius: 8px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+    direction: rtl;
+}
+.filters-container {
+    display: grid;
+    grid-template-columns: repeat(5, 1fr);
+    background-color: #fff;
+    padding: 20px;
+    border-radius: 8px;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+    margin-bottom: 30px;
+}
+
+.filter-item {
+    display: flex;
+       
+    flex-direction: column;
+}
+
+.filter-item label {
+    color: #555;
+    display: flex;
+    align-items: center;
+}
+
+.filter-item label svg {
+    margin-left: 5px;
+}
+
+.filter-item select {
+    font-size: 14px;
+    border: 1px solid #ddd;
+    width: 80%;
+    border-radius: 4px;
+    background-color: #f9f9f9;
+}
+
+.filter-button {
+    
+    color: white;
+    
+    font-size: 14px;
+  
+    cursor: pointer;
+  
+    margin-left: -190%;
+    margin-right: 210%;
+    display: flex;
+
+    justify-content: center;
+    align-items: center;
+}
+
+
+
+.results-header {
+    color: #333;
+}
+
+.results-table {
+    width: 100%;
+    border-collapse: collapse;
+    background-color: #fff;
+    border-radius: 8px;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+}
+
+.results-table th, .results-table td {
+    text-align: left;
+    padding: 12px;
+    border: 1px solid #ddd;
+    font-size: 14px;
+}
+
+.results-table th {
+    background-color: #7494ec;
+    color: white;
+}
+
+.results-table tbody tr:hover {
+    background-color: #f1f1f1;
+}
+
+.no-data {
+    text-align: center;
+    color: #999;
+    padding: 20px;
+}
+
+.filter-item label {
+    color: #555;
+    display: flex;
+    align-items: center;
+    justify-content: center; 
+}
+
+
+
+.filter-button:hover {
+    background-color: #0056b3;
+}

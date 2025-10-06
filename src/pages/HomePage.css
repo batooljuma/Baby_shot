@@ -1,0 +1,379 @@
+.home1{
+    top: 2%;
+    left: 10%;
+    position: absolute;
+    background-color: #f8f8f8;
+    width: 80%;
+    height: 50%;
+    border-radius: 20px;
+}
+
+.card11 i {
+    margin-bottom: 10px;
+  }
+  .main-container11 {
+    display: flex;
+    justify-content: space-around;
+    gap: 2%;
+    padding: 20px;
+    position: absolute;
+    top: 52%;
+    left: 8.7%;
+    width: 80%;
+
+  }
+  
+  .card11 {
+    background: #f8f8f8;
+    border: 1px solid #ddd;
+    border-radius: 20px;
+    text-align: center;
+    width: 25%;
+    padding: 10px;
+    cursor: pointer;
+  }
+  
+ 
+  .card11 h3 {
+    margin: 10px 0;
+  }
+  
+  .card11 button {
+    border: none;
+    padding: 5px 10px;
+    border-radius: 4px;
+    cursor: pointer;
+  }
+  
+  .card11 button:hover {
+    background: #0056b3;
+  }
+  
+  .overlay11 {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(0, 0, 0, 0.7);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+z-index: 10000;  
+}
+  
+  .overlay-content11 {
+    background: white;
+    padding: 20px;
+    border-radius: 8px;
+    position: relative;
+    width: 80%;
+    max-width: 600px;
+  }
+  
+  .overlay-content11 h2 {
+    margin-top: 0;
+  }
+  
+  .close-btn11 {
+    position: absolute;
+    top: 10px;
+    right: 10px;
+    background: red;
+    color: white;
+    border: none;
+    font-size: 20px;
+    cursor: pointer;
+  }
+
+
+
+
+
+  .content1{
+    position: absolute;
+    top: 128%;
+    left: 10%;
+    border-radius: 20px;
+    width: 77.4%;
+    background-color: #7494ec;
+  }
+
+.children-container1 {
+    text-align: center;
+    padding: 20px;
+   
+}
+.header1 {
+   
+    top: 0; 
+ 
+    width: 100%; 
+    display: flex;
+    
+    background-color: #7494ec;
+    color: white;
+    padding: 20px;
+}
+.header1 {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-color: #7494ec;
+    color: white;
+    padding: 20px;
+    
+}
+
+.header-logo1 {
+    width: 50px;
+    height: 60px;
+    margin-right: 15px;
+}
+div.development-stage1 img{border-radius: 20px;}
+.header-title1 {
+    font-size: 24px;
+    margin: 0;
+}
+
+.content1 {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+   
+    margin-top: 20px;
+    padding: 20px;
+    box-shadow: 0px 4px 8px rgba(0, 0, 0, 0.1);
+}
+
+.image-section1 {
+    flex: 1;
+    padding: 10px;
+    
+    overflow: hidden; 
+    height: 400px; 
+}
+
+.vaccine-image1 {
+    width: 100%;
+    height: 100%; 
+    object-fit: cover; 
+    position: absolute; 
+    transition: opacity 1s ease-in-out;
+    opacity: 0;
+}
+
+.vaccine-image.active1 {
+    opacity: 1;
+}
+
+.text-section1 {
+    flex: 1;
+    padding: 10px;
+    text-align: left;
+}
+
+.text-section1 h3 {
+    color: #7494ec;
+    font-size: 22px;
+}
+
+.text-section1 p {
+    color: #7494ec;
+    font-size: 18px;
+}
+
+.text-section1 {
+    flex: 1;
+    padding: 20px; 
+    text-align: left;
+    background-color: rgba(255, 255, 255, 0.9); 
+}
+
+.text-section1 h3 {
+    color: #7494ec; 
+    font-size: 24px;
+    margin-bottom: 10px;
+}
+
+.text-section1 p {
+    color: #7494ec; 
+    font-size: 16px; 
+    line-height: 1.6; 
+}
+.development-container1 {
+    margin: 0 auto;
+    padding: 20px;
+    background-color: #f9f9f9;
+    border-radius: 10px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+  }
+  
+  .title1 {
+    text-align: center;
+    color: #7494ec;
+    font-size: 32px;
+    margin-bottom: 20px;
+  }
+  
+  .subtitle1 {
+    text-align: center;
+    color: #7494ec;
+    font-size: 18px;
+    margin-bottom: 30px;
+  }
+.development-section1 {
+  display: flex;
+  flex-wrap: wrap; 
+  gap: 20px;
+  justify-content: space-between;
+}
+
+.development-stage1 {
+  background-color: #ffffff;
+  padding: 20px;
+  border-radius: 8px;
+  border: 2px solid #7494ec; 
+  width: calc(33% - 20px); 
+  box-sizing: border-box; 
+
+  display: flex;
+  flex-direction: column; 
+  justify-content: center; 
+  align-items: center; 
+  transition: all 0.3s ease-in-out; 
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+}
+.development-stage1:hover {
+    background-color: #c9d6ff; 
+    transform: scale(1.05);
+    box-shadow: 0 8px 12px rgba(0, 0, 0, 0.2); 
+    cursor: pointer;
+  }
+
+.development-stage img {
+  display: block;
+  margin: 0 auto 10px;
+}
+
+@media (max-width: 768px) {
+  .development-stage {
+    width: calc(50% - 20px); 
+  }
+}
+
+@media (max-width: 480px) {
+  .development-stage {
+    width: 100%; 
+  }
+}
+.currentAccidents{
+    position: absolute;
+    top: 305%;
+    width: 77.5%;
+    left: 10%;
+}
+
+
+.forMom{
+  position: absolute;
+  top: 87%;
+
+  max-height: 310px;
+  height: 310px;
+  left: 10%;
+}
+
+
+.advice-section {
+  
+  margin: 20px;
+  padding: 10px;
+  border-radius: 8px;
+}
+
+.child-advice {
+  margin-bottom: 15px;
+}
+
+.child-advice h4 {
+  margin: 0;
+  font-size: 1.2em;
+  color: #333;
+}
+
+.child-advice p {
+  margin: 5px 0 0;
+  font-size: 1em;
+  color: #555;
+}
+.fullscreen-modal {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background-color: rgba(0, 0, 0, 0.7);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  z-index: 1000; 
+  overflow: auto;
+}
+
+.modal-content {
+  background-color: white;
+  padding: 20px;
+  border-radius: 10px;
+  max-width: 500px;
+  width: 90%;
+  text-align: center;
+}
+.modal-button {
+  margin-top: 20px;
+  padding: 10px 20px;
+  background-color: #4CAF50;
+  color: white;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+.modal-button:hover {
+  background-color: #45a049;
+}
+
+
+
+
+
+.containerv {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  border-radius: 20px;
+  width: 80%;
+background-color: white;
+}
+
+.leftv, .rightv {
+  flex: 1;
+  text-align: center;
+}
+
+.center {
+  flex: 2;
+  text-align: center;
+}
+
+.center img {
+  width: 100%;
+  height: auto;
+}
+.finall{
+  position: absolute;
+  top: 377%;
+  left: 0%;
+  height: 200px;
+  width: 100%;
+}

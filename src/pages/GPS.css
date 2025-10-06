@@ -1,0 +1,76 @@
+.clinics-container,
+.places-container {
+  position: absolute;
+  top: 10%;
+  width: 12%; 
+  height: 45%;
+  background-color: rgba(255, 255, 255, 0.8);
+  border-radius: 12px;
+  padding: 12px;
+  overflow-y: auto;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15); 
+  z-index: 1;
+  font-family: 'Arial', sans-serif;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.clinics-container {
+  left: 1%;
+}
+
+.places-container {
+  right: 1%;
+}
+
+.clinics-container h3,
+.places-container h3 {
+  margin-top: 0;
+  font-size: 1.2rem;
+  color: #444;
+  border-bottom: 2px solid #f0f0f0;
+  padding-bottom: 8px;
+  text-align: center;
+}
+
+.clinics-list,
+.places-list {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.clinic-item,
+.place-item {
+  padding: 10px;
+  background-color: #f9f9f9;
+  border: 1px solid #e0e0e0;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: background-color 0.3s ease, box-shadow 0.3s ease;
+}
+
+.clinic-item:hover,
+.place-item:hover {
+  background-color: #f0f8ff;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.2);
+  transform: scale(1.02); 
+}
+
+.clinic-item span,
+.place-item span {
+  display: block;
+  font-size: 1rem;
+  color: #333;
+}
+
+.clinic-item span:first-child,
+.place-item span:first-child {
+  font-weight: bold;
+}
+
+.clinic-item span:last-child,
+.place-item span:last-child {
+  font-size: 0.9rem;
+  color: #666;
+  margin-top: 4px;
+}

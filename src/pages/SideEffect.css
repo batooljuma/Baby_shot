@@ -1,0 +1,69 @@
+.photo5{
+    width: 40%;
+    position: absolute;
+    margin-left: -49%;
+}
+.div212{
+
+    background-color: white;
+    width: 90%;
+    position: absolute;
+margin-left: -45%;
+    margin-top: -23%;
+    height: 90%;
+    border-radius: 50px;
+}
+div.div212 h3{
+    width: 40%;
+    margin-left: 45%;
+    margin-top: 8%;
+    color: cornflowerblue;
+
+
+}
+
+.di123{
+    position: absolute;
+    margin-left: 50%;
+    margin-top: 8%;
+}
+.buttt{
+    margin-left: -10%;
+    width: 500px;
+}
+
+.p1{
+    position: fixed;
+    margin-left: 12%;
+    margin-top: -5%;
+
+}
+.p2{
+    position: fixed;
+    margin-left:-12%;
+    margin-top: -5%;
+
+
+}
+div.p1 label{
+width: 100px;
+margin-left: 100px;
+}
+
+div.p1 input{
+    width: 300px;
+    }
+    div.p2 input{
+        width: 300px;
+        }
+div.p2 label{
+    position: absolute;
+    width: 190px;
+    margin-left: -5%;
+    }
+    
+    .modal12{width: 50%;
+        white-space: pre-wrap;
+        word-wrap: break-word; 
+        direction: rtl; 
+    }

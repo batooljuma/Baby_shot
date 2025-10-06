@@ -1,0 +1,97 @@
+button {
+  padding: 10px 20px;
+  font-size: 16px;
+  background-color: #7494ec;
+  color: white;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+  margin: 5px;
+  transition: background-color 0.3s ease;
+}
+.chart-container .chart {
+  
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 300px; 
+}
+button:hover {
+  background-color: rgba(0, 123, 255, 0.5);
+}
+.chart-container .chart {
+  width: 100%;
+  height: 350px; 
+}
+button:focus {
+  outline: none;
+  box-shadow: 0 0 5px rgba(0, 123, 255, 0.5);
+}
+select {
+  padding: 8px 12px;
+  font-size: 16px;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+  background-color: #f9f9f9;
+  width: 250px;
+  margin-bottom: 15px;
+  transition: background-color 0.3s ease;
+}
+
+select:focus {
+  background-color: #e0e0e0;
+  border-color: #888;
+  outline: none;
+}
+
+option {
+  padding: 8px;
+  font-size: 16px;
+}
+
+.chart-container {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 15px;
+}
+
+.m, .mm {
+  display: flex;
+  flex-direction: column;
+  width: 48%;
+  min-width: 400px; 
+  min-height: 350px;
+  
+}
+
+.mmm{
+  padding-left: 45%;
+  
+
+}
+.button-container {
+  display: flex;
+  margin-left: -10.5%;
+}
+
+
+div.a123 h1{
+  font-size:1cm;
+}
+.text-above-svg {
+  position: relative;
+  z-index: 1; 
+}
+.curvee {
+  position: absolute;
+  top: 0;
+  left: 0;
+  z-index: 0; 
+}
+
+select {
+  display: block;
+  margin: 15PX auto 30px;
+
+}

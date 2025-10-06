@@ -1,0 +1,302 @@
+@import '@fortawesome/fontawesome-free/css/all.min.css';
+
+.vaccine-list {
+    padding: 50px;
+    text-align: center;
+    margin-left: -2%;
+   width: 96%;
+   border-radius: 20px;
+    background-color: white;
+
+  }
+  
+ .Identify{
+    border-radius: 20px;;
+ } 
+ h1{color: #7494ec;
+    font-size:5ch;
+    margin-bottom: -5PX;
+
+ }
+ div.vaccine-list h2 {color: #7494ec;
+  font-size:3ch;
+  margin-bottom: -5PX;
+
+}
+ 
+  .vaccines-containr {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 20px;
+  }
+  
+  
+  
+  .modal-overlay {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(39, 38, 63, 0.7);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    z-index: 1000;
+  }
+  
+  .vaccine-details-modal {
+    background-color: #7494ec;
+    color: white;
+    padding: 20px;
+    border-radius: 10px;
+    max-width: 600px;
+    width: 100%;
+    position: relative;
+    direction: rtl; 
+    text-align: right;
+  }
+ 
+  .close-btn {
+    position: absolute;
+    top: 10px;
+    left: 10px;
+    background: none;
+    border: none;
+    color: white;
+    font-size: 20px;
+    cursor: pointer;
+  }
+ 
+  
+  .vaccine-details-modal h3 {
+    margin-bottom: 15px;
+  }
+  
+  .vaccine-details-modal p {
+    margin-bottom: 10px;
+  }
+  
+  .image-containeRRr {
+    position: relative;
+    display: inline-block;
+  }
+  
+  .Identify {
+    width: 100%;
+    height: auto;
+    border-radius: 8px;
+  }
+  
+  .check-icon1 {
+    position: absolute;
+    top: 59%; 
+    left: 94%;
+    font-size: 2rem;
+    color: #4caf50; 
+  }
+  
+  .check-icon2 {
+    position: absolute;
+    top: 59%; 
+      left: 83%;
+    font-size: 2rem;
+    color: #4caf50; 
+  }
+
+  .check-icon3 {
+    position: absolute;
+    top: 59%; 
+       left:71%;
+    font-size: 2rem;
+    color: #4caf50; 
+  }
+  .check-icon4 {
+    position: absolute;
+    top: 59%; 
+       left: 60%;
+    font-size: 2rem;
+    color: #4caf50; 
+  }
+  .check-icon5 {
+    position: absolute;
+    top: 59%; 
+       left: 49%;
+    font-size: 2rem;
+    color: #4caf50; 
+  }
+  .check-icon6 {
+    position: absolute;
+    top: 59%; 
+     left: 38%;
+    font-size: 2rem;
+    color: #4caf50; 
+  }
+  .check-icon7 {
+    position: absolute;
+    top: 59%; 
+        left: 27%;
+    font-size: 2rem;
+    color: #4caf50; 
+  }
+
+  .icon-right-down {
+    position: absolute;
+    margin-right: 400px;  
+    margin-top: -20px;   
+  }
+  
+
+
+  .check-icon8 {
+    position: absolute;
+    top: 59%; 
+    left: 16%;
+    font-size: 2rem;
+    color: #4caf50; 
+  }
+  .check-icon9 {
+    position: absolute;
+    top: 59%; 
+    left: 5%;
+    font-size: 2rem;
+    color: #4caf50; 
+  }
+  .status-overlay {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(0, 0, 0, 0.7); 
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    z-index: 1000;
+  }
+  
+  .status-box {
+    background-color: black;
+    color: white;
+    padding: 20px;
+    border-radius: 10px;
+    position: relative;
+    width: 80%;
+    max-width: 600px;
+    text-align: center;
+  }
+  
+  .status-content h2 {
+    margin-bottom: 20px;
+  }
+  
+  .close-btn {
+    position: absolute;
+    top: 10px;
+    right: 10px;
+    background: transparent;
+    border: none;
+    color: white;
+    font-size: 20px;
+    cursor: pointer;
+  }
+  
+  .vaccines-container {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 15px;
+    padding: 20px;
+  }
+  
+  .vaccine-item {
+    width: 80px;
+    height: 80px;
+    border-radius: 50%;
+    background-color: #f9f9f9;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    font-size: 14px;
+    color: #4f6c88;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+    cursor: pointer;
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+  }
+  
+  .vaccine-item:hover {
+    transform: scale(1.1);
+    box-shadow: 0 6px 10px rgba(0, 0, 0, 0.2);
+  }
+
+.vaccine-item h4 {
+    font-size: 1.2rem;
+    color: #34495e;
+    margin-bottom: 10px;
+}
+
+.vaccine-item p {
+    font-size: 1rem;
+    color: #7f8c8d;
+}
+
+
+
+.vaccine-details-modal img {
+    max-width: 100%;
+    height: auto;
+    border-radius: 8px;
+    margin-bottom: 15px;
+}
+
+.containeRRr {
+  padding-left: 40PX;
+  display: flex;
+  flex-wrap: nowrap;
+  gap: 10px;
+  justify-content: center;
+}
+
+.card {
+  width: 155px;
+  border: 2px solid #ccc;
+  border-radius: 8px;
+  cursor: pointer;
+  overflow: hidden;
+  transition: all 0.3s ease;
+}
+
+.card img {
+  width: 100%;
+}
+
+.info {
+  background-color: #f0f0f0;
+  padding: 10px;
+  border-top: 1px solid #ccc;
+}
+
+
+.close-btn {
+    border: none;
+    color: white;
+    font-size: 16px;
+    padding: 10px 15px;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+}
+
+.close-btn:hover {
+    background-color: #c0392b;
+}
+.lalab{
+  max-width: 500px;
+    margin-left: 35%;
+}
+.vaccine-details-modal h3 {
+    font-size: 1.5rem;
+    text-align: center; 
+}

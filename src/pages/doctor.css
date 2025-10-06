@@ -1,0 +1,23 @@
+.doctor{
+
+    position: absolute;
+    top: 46.4%;
+    left: 25%;
+    transform: translateX(-50%);
+    width: 700px;
+    height: 400px;
+    z-index: 2;
+
+ }
+ .clssdoctor{
+    background-color: white;
+ }.content{
+   z-index: 2;
+
+ }
+ .iconS{
+   color: white;
+   position:absolute;
+   margin-left: 35%;
+   margin-top: 65px;
+ }

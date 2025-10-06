@@ -1,0 +1,71 @@
+
+  
+  .main-circle {
+    position: fixed;
+    left: 10px;
+    z-index: 2;
+    width: 60px;
+    height: 60px;
+    background-color: #5d76bc;
+    color: white;
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 24px;
+    cursor: pointer;
+    transition: transform 0.3s;
+    top: 20px;
+  }
+  
+  .extra-icons { z-index: 2;
+    position: fixed;
+    top: 20px;
+    display: flex;
+    flex-direction: column;
+  }
+  .iconHome{margin-left: -20px;
+color:white;}
+  .iconHome1{margin-top: 50px;
+margin-left: -20px;
+}
+
+  .iconHome2{margin-top: 100px;margin-left: -20px;}
+
+  .iconHome3{margin-top: 150px;margin-left: -20px;}
+  .iconHome4{margin-top: 200px;margin-left: -20px;}
+  .iconHome5{margin-top: 250px;margin-left: -20px;}
+  .iconHome6{margin-top: 300px;margin-left: -20px;}
+  .iconHome7{margin-top: 350px;margin-left: -20px;}
+  .iconHome8{margin-top: 400px;margin-left: -20px;}
+
+  .iconHome9{margin-top: 450px;margin-left: -20px;}
+  .iconHome10{margin-top: 500px;margin-left: -20px;}
+  .iconHome11{margin-top: 550px;margin-left: -20px;}
+  .circle {
+    position: fixed;
+    width: 60px;
+    height: 60px;
+    color: #5d76bc;
+    
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 24px;
+    cursor: pointer;
+  }
+  .iconHome{margin-left: -30px;
+    color:white;}
+  .label {z-index: 2;
+    position: absolute;
+    top: 50%;
+    left: 120%;
+    transform: translateY(-50%);
+    background-color: #90B2FF;
+    color: #fff;
+    padding: 5px 10px;
+    border-radius: 5px;
+    font-size: 14px;
+    white-space: nowrap;
+  }
+  

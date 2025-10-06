@@ -1,0 +1,153 @@
+تنسيق الصفحة الرئيسية
+.doctor-page {
+  color: #333;
+  background-color: red;
+  border-radius: 30px;
+  height: 650px;
+  width: 1100px;
+  overflow: hidden;
+  position: relative;
+  margin: 20px;
+  border-radius: 30px;
+}
+
+
+.doctor-page h1, h2 {
+  text-align: center;
+  color: #7494ec;
+  margin-bottom: 20px;
+}
+
+.appointments-table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 20px;
+  background-color: #fff;
+}
+
+.appointments-table th,
+.appointments-table td {
+  border: 1px solid #ddd;
+  padding: 12px;
+  text-align: center;
+}
+
+.appointments-table th {
+  background-color: #7494ec;
+  color: #fff;
+  font-size: 14px;
+}
+
+.appointments-table td {
+  font-size: 14px;
+}
+
+.appointments-table tr:hover {
+  background-color: #e6f7ff;
+}
+
+.appointments-list p {
+  text-align: center;
+  color: #888;
+  font-size: 16px;
+  margin-top: 20px;
+}
+
+@media (max-width: 768px) {
+  .doctor-page {
+    padding: 15px;
+  }
+
+  .appointments-table th,
+  .appointments-table td {
+    font-size: 14px;
+    padding: 8px;
+  }
+
+  .doctor-page h1, h2 {
+    font-size: 18px;
+  }
+}
+.radio-buttons{
+margin-left: -350%;
+}
+.appointments-table {
+  direction: rtl; 
+  text-align: center;
+}
+
+.appointments-table th,
+.appointments-table td {
+  text-align: right; 
+}
+.doctor-page {
+  padding: 20px;
+  position: relative;
+  border-radius: 30px;
+  background-color: white;
+  border-radius: 30px;
+  width: 1100px;
+  color: #333;
+}
+
+h2, h3 {
+  color: #7494ec;
+}
+
+.datepicker-container {
+  margin-bottom: 20px;
+}
+
+.appointments-table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 20px;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+}
+
+.appointments-table th,
+.appointments-table td {
+  padding: 10px;
+  text-align: center;
+  border: 1px solid #ddd;
+}
+
+.appointments-table th {
+  background-color: #7494ec;
+  color: #fff;
+}
+.radio-buttons input:disabled + label {
+  color: #999; 
+  cursor: not-allowed;
+}
+
+.appointments-table tr:nth-child(even) {
+  background-color: #f2f2f2;
+}
+
+.appointments-table tr:hover {
+  background-color: #e9f5ff;
+
+}
+
+.radio-buttons {
+  justify-content: center;
+}
+
+.radio-buttons label {
+  cursor: pointer;
+}
+
+.radio-buttons {
+  margin-left: -350px;
+}
+
+.datepicker {
+  border: 1px solid #ddd;
+  padding: 10px;
+  border-radius: 4px;
+}
+
+.datepicker-container h3 {
+  margin-bottom: 10px;
+}
